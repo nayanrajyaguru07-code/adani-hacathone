@@ -1,0 +1,5 @@
+Dispatch_ID,IUS_Plant_Name,Available_Stock_MT,Dispatched_Quantity_MT,Dispatch_Date
+D001,IUS_Digvijay_Plant,5000,100,2023-10-01
+D002,IUS_Digvijay_Plant,4900,150,2023-10-02
+D003,IUS_Digvijay_Plant,4750,200,2023-10-03
+D004,IUS_Ambuja_Plant,3000,300,2023-10-03

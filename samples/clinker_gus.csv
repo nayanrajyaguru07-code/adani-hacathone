@@ -1,0 +1,5 @@
+Dispatch_ID,GUS_Plant_Name,Received_Quantity_MT,Receipt_Date
+D001,GUS_Ahmedabad,100,2023-10-01
+D002,GUS_Surat,149,2023-10-02
+D003,GUS_Ahmedabad,195,2023-10-03
+D004,GUS_Pune,290,2023-10-04
